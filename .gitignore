@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+.venv/
+
+# Preserved original code (not part of clean tree)
+old_backend/
+old_frontend/
+old_contracts/
+
+# Leftover from original repo (not part of clean tree)
+action.yml
+docker-compose.example.yml
+git_config_check.sh
+
+# Data: exclude the dataset symlink, keep the trained model
+data/smartbugs
+data/smartbugs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

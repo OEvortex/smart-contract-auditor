@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chainaudit"
+version = "2.0.0"
+description = "Slither + ML exploitability classifier for smart contracts."
+requires-python = ">=3.10"
+dependencies = [
+  "slither-analyzer>=0.11",
+  "solc-select>=1.0",
+  "scikit-learn>=1.3",
+  "pandas>=2.0",
+  "joblib>=1.3",
+  "jinja2>=3.1",
+  "rich>=13.0",
+]
+
+[project.optional-dependencies]
+api = ["fastapi>=0.110", "uvicorn[standard]>=0.27", "python-multipart>=0.0.9"]
+test = ["pytest>=8.0", "pytest-cov>=4.0", "httpx>=0.27"]
+
+[project.scripts]
+chainaudit = "chainaudit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["chainaudit*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
