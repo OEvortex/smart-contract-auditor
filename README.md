@@ -1,5 +1,7 @@
 # chainaudit
 
+Working fix of [aizen299/smart-contract-auditor](https://github.com/aizen299/smart-contract-auditor). Clean rewrite with ~30 bugs fixed, a Slither-trained exploitability classifier, and honest metrics.
+
 Slither + a Slither-trained classifier for Solidity and Solana contracts.
 
 ```
